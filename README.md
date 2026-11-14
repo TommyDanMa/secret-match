@@ -61,14 +61,3 @@ The tests use a temporary SQLite database and fictional candidates. They exercis
 matching, mismatching, replay rejection, expiry, validation, and concurrent requests.
 A passing run supports these tested cases, not a universal privacy guarantee.
 
-## Contributions and AI assistance
-
-Tommy identified the practical need and specified the requested functionality,
-including single-use challenge links and expiration.
-Most of the original implementation was AI-generated; manually writing code was
-not the main objective. The exact original AI tool and file-level division of work
-are not recorded here. Codex produced the November 2026 conditional-update fix,
-regression tests, and documentation corrections. FastAPI, SQLAlchemy, Jinja2,
-Uvicorn, python-multipart and Pydantic provide external dependencies; Python's
-`hashlib` and `secrets` implement hashing and token generation. See `requirements.txt`
-and the source imports. No claim of original cryptographic research is made.
